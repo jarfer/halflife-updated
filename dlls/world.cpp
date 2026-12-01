@@ -554,6 +554,9 @@ void CWorld::Precache()
 	// player precaches
 	W_Precache(); // get weapon precaches
 
+	// Resonance Catscade: cats can be spawned at runtime on any map
+	UTIL_PrecacheOther("monster_cat");
+
 	ClientPrecache();
 
 	// sounds used from C physics code

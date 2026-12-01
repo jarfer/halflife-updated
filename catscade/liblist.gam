@@ -1,0 +1,10 @@
+// Resonance Catscade
+game "Resonance Catscade"
+startmap "c1a0e"
+trainmap "t0a0"
+mpentity "info_player_deathmatch"
+gamedll "dlls\hl.dll"
+gamedll_linux "dlls/hl.so"
+cldll "1"
+type "singleplayer_only"
+version "0.1"

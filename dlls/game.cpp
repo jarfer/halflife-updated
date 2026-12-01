@@ -475,6 +475,8 @@ static bool SV_InitServer()
 	return true;
 }
 
+void Catscade_RegisterCvars(); // Resonance Catscade
+
 // Register your console variables here
 // This gets called one time when the game is initialied
 void GameDLLInit()
@@ -932,6 +934,8 @@ void GameDLLInit()
 	CVAR_REGISTER(&sv_pushable_fixed_tick_fudge);
 
 	InitMapLoadingUtils();
+
+	Catscade_RegisterCvars();
 
 	SERVER_COMMAND("exec skill.cfg\n");
 }

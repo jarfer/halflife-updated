@@ -1,0 +1,49 @@
+// Resonance Catscade entity definitions.
+// Load this in bspguy (Settings -> FGDs) alongside halflife.fgd.
+
+@PointClass size(-12 -12 0, 12 12 24) color(255 170 0) studio("models/houndeye.mdl") = monster_cat : "Cat"
+[
+	targetname(target_source) : "Name"
+	angles(string) : "Pitch Yaw Roll (Y Z X)" : "0 0 0"
+	model(studio) : "Model override (blank = default)" : ""
+	skin(integer) : "Skin" : 0
+]
+
+@PointClass size(-8 -8 -8, 8 8 8) color(255 128 0) = catscade_spawner : "Cat release point (replaces the sample cart)"
+[
+	targetname(target_source) : "Name"
+	initial(integer) : "Cats in the first burst" : 3
+	maxcats(integer) : "Total cats to release" : 24
+	interval(string) : "Seconds between releases (start)" : "6"
+	accel(string) : "Interval multiplier per release (<1 speeds up)" : "0.95"
+	mininterval(string) : "Fastest release interval" : "1.5"
+	radius(string) : "Scatter radius" : "48"
+	skins(integer) : "Random skin from 0..skins-1" : 1
+	catmodel(studio) : "Cat model (blank = default)" : ""
+	spawnflags(flags) =
+	[
+		1 : "Start releasing on map load" : 0
+	]
+]
+
+@PointClass size(-8 -8 -8, 8 8 8) color(255 0 0) = catscade_controller : "Criticality monitor"
+[
+	targetname(target_source) : "Name"
+	target(target_destination) : "Fire on CRITICALITY (the original cascade trigger's target)"
+	critical(integer) : "Panicking cats needed at once" : 8
+	sustain(string) : "Seconds criticality must hold" : "2"
+	warn(integer) : "Panicking cats for the warning" : 4
+	warntarget(target_destination) : "Fire on warning"
+	vanishdelay(string) : "Seconds after criticality before cats teleport away (0 = never)" : "4"
+	spawnflags(flags) =
+	[
+		1 : "Start disarmed (trigger to arm)" : 0
+	]
+]
+
+@PointClass size(-8 -8 -8, 8 8 8) color(255 255 0) = env_cat_disturbance : "Noise the cats can hear"
+[
+	targetname(target_source) : "Name"
+	volume(integer) : "Loudness (AI hearing radius)" : 512
+	duration(string) : "Duration (seconds)" : "0.3"
+]

@@ -183,6 +183,8 @@ cmd /c ""$(ProjectDir)..\..\filecopy.bat" "$(SolutionDir)../../network" "" "delt
     <ClCompile Include="..\..\dlls\player.cpp" />
     <ClCompile Include="..\..\dlls\python.cpp" />
     <ClCompile Include="..\..\dlls\rat.cpp" />
+    <ClCompile Include="..\..\dlls\cat.cpp" />
+    <ClCompile Include="..\..\dlls\catscade.cpp" />
     <ClCompile Include="..\..\dlls\roach.cpp" />
     <ClCompile Include="..\..\dlls\rpg.cpp" />
     <ClCompile Include="..\..\dlls\satchel.cpp" />
@@ -223,6 +225,7 @@ cmd /c ""$(ProjectDir)..\..\filecopy.bat" "$(SolutionDir)../../network" "" "delt
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\common\beamdef.h" />
+    <ClInclude Include="..\..\dlls\catscade.h" />
     <ClInclude Include="..\..\common\com_model.h" />
     <ClInclude Include="..\..\common\const.h" />
     <ClInclude Include="..\..\common\con_nprint.h" />

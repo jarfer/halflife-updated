@@ -83,6 +83,9 @@ target_sources(hl PRIVATE
 	player.cpp
 	python.cpp
 	rat.cpp
+	cat.cpp
+	catscade.cpp
+	catscade.h
 	roach.cpp
 	rpg.cpp
 	satchel.cpp
